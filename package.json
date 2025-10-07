@@ -1,0 +1,33 @@
+{
+  "name": "message-queue-learning",
+  "version": "1.0.0",
+  "description": "Learning Message Queues with RabbitMQ, Node.js, and Express.js",
+  "main": "index.js",
+  "scripts": {
+    "producer": "node src/producer/server.js",
+    "consumer-auto": "node src/consumers/auto-ack-consumer.js",
+    "consumer-manual": "node src/consumers/manual-ack-consumer.js",
+    "consumer-nack": "node src/consumers/nack-consumer.js",
+    "consumer-persistent": "node src/consumers/persistent-consumer.js",
+    "test-messages": "node src/examples/test-messages.js"
+  },
+  "keywords": [
+    "message-queue",
+    "rabbitmq",
+    "nodejs",
+    "express",
+    "microservices"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
